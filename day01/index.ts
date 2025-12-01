@@ -24,7 +24,6 @@ for (const move of input) {
     part2++
   }
 
-
   part2 += rotations
   pos = mod(pos + move, 100)
 
